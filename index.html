@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>simple things</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a href="#" class="logo" id="logoLink">simple things</a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#" class="nav-link" id="allLink">все</a>
+        <a href="#" class="nav-link" id="listLink">список (0)</a>
+      </nav>
+    </header>
+
+    <main class="main" id="mainContainer">
+      <section class="idea" id="mainView" aria-live="polite">
+        <div class="idea-content" id="ideaContent">
+          <p class="idea-meta" id="ideaMeta"></p>
+          <h1 class="idea-title" id="ideaTitle"></h1>
+          <p class="idea-note" id="ideaNote"></p>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn-primary" id="takeBtn">беру</button>
+          <button type="button" class="btn-secondary" id="nextBtn">ещё →</button>
+        </div>
+      </section>
+
+      <section class="list-view" id="listView" hidden aria-label="Мой список">
+        <div class="list-section" id="activeListContainer"></div>
+        <div class="completed-section" id="completedSection" hidden>
+          <h2 class="completed-heading">выполнено</h2>
+          <div class="completed-list" id="completedListContainer"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <p class="hint">пробел — другая идея</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-text" id="toastText"></span>
+    <span class="toast-progress" id="toastProgress"></span>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
